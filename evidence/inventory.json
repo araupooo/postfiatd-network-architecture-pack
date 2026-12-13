@@ -1,0 +1,3207 @@
+{
+  "by_category": {
+    "ledger_close_timing": 46,
+    "peer_overlay": 291,
+    "peerfinder_topology": 41,
+    "propagation_relay": 64,
+    "validation_freshness": 7,
+    "validator_list_quorum": 83
+  },
+  "entries": [
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 49,
+      "text": "<< \", ledgerMIN_CLOSE: \" << parms.ledgerMIN_CLOSE.count() << \"ms\""
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 83,
+      "text": "if (openTime < parms.ledgerMIN_CLOSE)"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 86,
+      "text": "CLOG(clog) << \"not closing because under ledgerMIN_CLOSE. \";"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 196,
+      "text": "<< parms.ledgerMIN_CONSENSUS.count() << \"ms\""
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 197,
+      "text": "<< \" max consensus time \" << parms.ledgerMAX_CONSENSUS.count()"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 199,
+      "text": "<< \" minimum consensus percentage: \" << parms.minCONSENSUS_PCT"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 202,
+      "text": "if (currentAgreeTime <= parms.ledgerMIN_CONSENSUS)"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 212,
+      "text": "if (currentAgreeTime < (previousAgreeTime + parms.ledgerMIN_CONSENSUS))"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 226,
+      "text": "parms.minCONSENSUS_PCT,"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 227,
+      "text": "currentAgreeTime > parms.ledgerMAX_CONSENSUS,"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 243,
+      "text": "parms.minCONSENSUS_PCT,"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 244,
+      "text": "currentAgreeTime > parms.ledgerMAX_CONSENSUS,"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 257,
+      "text": "parms.ledgerMAX_CONSENSUS,"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 258,
+      "text": "parms.ledgerABANDON_CONSENSUS))"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 89,
+      "text": "end consensus without minCONSENSUS_PCT agreement."
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 662,
+      "text": "prevRoundTime_ = adaptor_.parms().ledgerIDLE_INTERVAL;"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1214,
+      "text": "adaptor_.parms().ledgerIDLE_INTERVAL,"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1218,
+      "text": "<< \"ledgerIDLE_INTERVAL: \""
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1219,
+      "text": "<< adaptor_.parms().ledgerIDLE_INTERVAL.count()"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1264,
+      "text": "<< \"max consensus time: \" << parms.ledgerMAX_CONSENSUS.count() << \", \""
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1272,
+      "text": "result_->roundTime.read() > parms.ledgerMAX_CONSENSUS)"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1394,
+      "text": "if (result_->roundTime.read() < parms.ledgerMIN_CONSENSUS)"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1396,
+      "text": "CLOG(clog) << \"ledgerMIN_CONSENSUS not reached: \""
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1397,
+      "text": "<< parms.ledgerMIN_CONSENSUS.count() << \"ms. \";"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1579,
+      "text": "auto const [neededWeight, newState] = getNeededWeight("
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1597,
+      "text": "participantsNeeded(participants, parms.avCT_CONSENSUS_PCT);"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1770,
+      "text": "parms.avalancheCutoffs.size() * parms.avMIN_ROUNDS;"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 79,
+      "text": "std::size_t const minCONSENSUS_PCT = 67;"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 82,
+      "text": "std::chrono::milliseconds const ledgerIDLE_INTERVAL ="
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 86,
+      "text": "std::chrono::milliseconds const ledgerMIN_CONSENSUS ="
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 95,
+      "text": "std::chrono::milliseconds const ledgerMAX_CONSENSUS ="
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 99,
+      "text": "std::chrono::milliseconds const ledgerMIN_CLOSE = std::chrono::seconds{2};"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 113,
+      "text": "std::chrono::milliseconds const ledgerABANDON_CONSENSUS ="
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 146,
+      "text": "std::map<AvalancheState, AvalancheCutoff> const avalancheCutoffs{"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 160,
+      "text": "std::size_t const avCT_CONSENSUS_PCT = 75;"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 173,
+      "text": "getNeededWeight("
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 182,
+      "text": "auto const& currentCutoff = p.avalancheCutoffs.at(currentState);"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 188,
+      "text": "auto const& nextCutoff = p.avalancheCutoffs.at(currentCutoff.next);"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 192,
+      "text": "\"ripple::getNeededWeight : next state valid\");"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/DisputedTx.h",
+      "line": 97,
+      "text": "auto const& currentCutoff = p.avalancheCutoffs.at(avalancheState_);"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/DisputedTx.h",
+      "line": 98,
+      "text": "auto const& nextCutoff = p.avalancheCutoffs.at(currentCutoff.next);"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/DisputedTx.h",
+      "line": 120,
+      "text": "// Does this transaction have more than minCONSENSUS_PCT agreement"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/DisputedTx.h",
+      "line": 129,
+      "text": "// Returns true if the tx has more than minCONSENSUS_PCT percent"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/DisputedTx.h",
+      "line": 132,
+      "text": "weight > p.minCONSENSUS_PCT || weight < (100 - p.minCONSENSUS_PCT);"
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/DisputedTx.h",
+      "line": 299,
+      "text": "auto const [requiredPct, newState] = getNeededWeight("
+    },
+    {
+      "category": "ledger_close_timing",
+      "file": "src/xrpld/consensus/Validations.h",
+      "line": 86,
+      "text": "*  ledgerMAX_CONSENSUS such that validators who are waiting for"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/Cluster.h",
+      "line": 100,
+      "text": "for_each(std::function<void(ClusterNode const&)> func) const;"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/Overlay.h",
+      "line": 146,
+      "text": "broadcast(protocol::TMProposeSet& m) = 0;"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/Overlay.h",
+      "line": 150,
+      "text": "broadcast(protocol::TMValidation& m) = 0;"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/Overlay.h",
+      "line": 159,
+      "text": "relay("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/Overlay.h",
+      "line": 171,
+      "text": "relay("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/Overlay.h",
+      "line": 176,
+      "text": "/** Relay a transaction. If the tx reduce-relay feature is enabled then"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/Overlay.h",
+      "line": 177,
+      "text": "* randomly select peers to relay to and queue transaction's hash"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/Overlay.h",
+      "line": 180,
+      "text": "* @param m transaction's protocol message to relay"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/Overlay.h",
+      "line": 184,
+      "text": "relay("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/Overlay.h",
+      "line": 233,
+      "text": "/** Returns tx reduce-relay metrics"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/Overlay.h",
+      "line": 234,
+      "text": "@return json value of tx reduce-relay metrics"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/ReduceRelayCommon.h",
+      "line": 52,
+      "text": "// Wait before reduce-relay feature is enabled on boot up to let"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/Slot.h",
+      "line": 52,
+      "text": "Selected,   // selected to relay, counting if Slot in Counting"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/Slot.h",
+      "line": 53,
+      "text": "Squelched,  // squelched, doesn't relay"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/Cluster.cpp",
+      "line": 83,
+      "text": "Cluster::for_each(std::function<void(ClusterNode const&)> func) const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/ConnectAttempt.cpp",
+      "line": 42,
+      "text": ", sink_(journal, OverlayImpl::makePrefix(id))"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/ConnectAttempt.cpp",
+      "line": 330,
+      "text": "if (!OverlayImpl::isPeerUpgrade(response_))"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/ConnectAttempt.h",
+      "line": 28,
+      "text": "class ConnectAttempt : public OverlayImpl::Child,"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/Handshake.h",
+      "line": 98,
+      "text": "@param txReduceRelayEnabled if true then transaction reduce-relay feature is"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/Handshake.h",
+      "line": 100,
+      "text": "@param vpReduceRelayEnabled if true then validation/proposal reduce-relay"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/Handshake.h",
+      "line": 142,
+      "text": "// validation/proposal reduce-relay base squelch feature"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/Handshake.h",
+      "line": 144,
+      "text": "// transaction reduce-relay feature"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/Handshake.h",
+      "line": 221,
+      "text": "@param txReduceRelayEnabled if true then transaction reduce-relay feature is"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/Handshake.h",
+      "line": 223,
+      "text": "@param vpReduceRelayEnabled if true then validation/proposal reduce-relay"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/Handshake.h",
+      "line": 241,
+      "text": "@param txReduceRelayEnabled if true then transaction reduce-relay feature is"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/Handshake.h",
+      "line": 243,
+      "text": "@param vpReduceRelayEnabled if true then validation/proposal reduce-relay"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/Message.cpp",
+      "line": 48,
+      "text": "// the process. PeerImp::send refuses this empty representation."
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/ObjectByHashLimits.h",
+      "line": 21,
+      "text": "// Reduced-relay peers legitimately request the existing 10,000-hash"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 60,
+      "text": "OverlayImpl::Child::Child(OverlayImpl& overlay) : overlay_(overlay)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 64,
+      "text": "OverlayImpl::Child::~Child()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 71,
+      "text": "OverlayImpl::Timer::Timer(OverlayImpl& overlay)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 77,
+      "text": "OverlayImpl::Timer::stop()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 86,
+      "text": "OverlayImpl::Timer::async_wait()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 94,
+      "text": "OverlayImpl::Timer::on_timer(error_code ec)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 111,
+      "text": "if ((++overlay_.timer_count_ % Tuning::checkIdlePeers) == 0)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 119,
+      "text": "OverlayImpl::OverlayImpl("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 147,
+      "text": "std::bind(&OverlayImpl::collect_metrics, this),"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 163,
+      "text": "OverlayImpl::onHandoff("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 303,
+      "text": "\"ripple::OverlayImpl::onHandoff : peer is inserted\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 330,
+      "text": "OverlayImpl::isPeerUpgrade(http_request_type const& request)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 339,
+      "text": "OverlayImpl::makePrefix(std::uint32_t id)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 347,
+      "text": "OverlayImpl::makeRedirectResponse("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 374,
+      "text": "OverlayImpl::makeErrorResponse("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 394,
+      "text": "OverlayImpl::connect(beast::IP::Endpoint const& remote_endpoint)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 396,
+      "text": "XRPL_ASSERT(work_, \"ripple::OverlayImpl::connect : work is set\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 433,
+      "text": "OverlayImpl::add_active(std::shared_ptr<PeerImp> const& peer)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 441,
+      "text": "\"ripple::OverlayImpl::add_active : peer is inserted\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 452,
+      "text": "\"ripple::OverlayImpl::add_active : peer ID is inserted\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 471,
+      "text": "OverlayImpl::remove(std::shared_ptr<PeerFinder::Slot> const& slot)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 476,
+      "text": "iter != m_peers.end(), \"ripple::OverlayImpl::remove : valid input\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 481,
+      "text": "OverlayImpl::start()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 566,
+      "text": "OverlayImpl::stop()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 568,
+      "text": "strand_.dispatch(std::bind(&OverlayImpl::stopChildren, this));"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 583,
+      "text": "OverlayImpl::onWrite(beast::PropertyStream::Map& stream)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 605,
+      "text": "OverlayImpl::activate(std::shared_ptr<PeerImp> const& peer)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 616,
+      "text": "\"ripple::OverlayImpl::activate : peer ID is inserted\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 627,
+      "text": "XRPL_ASSERT(size(), \"ripple::OverlayImpl::activate : nonzero peers\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 631,
+      "text": "OverlayImpl::onPeerDeactivate(Peer::id_t id)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 638,
+      "text": "OverlayImpl::onManifests("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 657,
+      "text": "protocol::TMManifests relay;"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 695,
+      "text": "relay.add_list()->set_stobject(s);"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 703,
+      "text": "\"ripple::OverlayImpl::onManifests : manifest \""
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 725,
+      "text": "// relay each; make a sustained stream of them add up for the sender."
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 742,
+      "text": "if (!relay.list().empty())"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 743,
+      "text": "for_each([m2 = std::make_shared<Message>(relay, protocol::mtMANIFESTS)]("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 748,
+      "text": "OverlayImpl::reportInboundTraffic(TrafficCount::category cat, int size)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 754,
+      "text": "OverlayImpl::reportOutboundTraffic(TrafficCount::category cat, int size)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 763,
+      "text": "OverlayImpl::size() const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 770,
+      "text": "OverlayImpl::limit()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 776,
+      "text": "OverlayImpl::getOverlayInfo()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 782,
+      "text": "for_each([&](std::shared_ptr<PeerImp>&& sp) {"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 821,
+      "text": "OverlayImpl::getServerInfo()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 860,
+      "text": "OverlayImpl::getServerCounts()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 866,
+      "text": "OverlayImpl::getUnlInfo()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 897,
+      "text": "OverlayImpl::json()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 908,
+      "text": "OverlayImpl::processCrawl(http_request_type const& req, Handoff& handoff)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 945,
+      "text": "OverlayImpl::processValidatorList("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1013,
+      "text": "OverlayImpl::processHealth(http_request_type const& req, Handoff& handoff)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1111,
+      "text": "OverlayImpl::processRequest(http_request_type const& req, Handoff& handoff)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1119,
+      "text": "OverlayImpl::getActivePeers() const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1124,
+      "text": "for_each([&ret](std::shared_ptr<PeerImp>&& sp) {"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1132,
+      "text": "OverlayImpl::getActivePeers("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1152,
+      "text": "// tx reduced relay feature disabled"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1167,
+      "text": "OverlayImpl::checkTracking(std::uint32_t index)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1169,
+      "text": "for_each("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1174,
+      "text": "OverlayImpl::findPeerByShortID(Peer::id_t const& id) const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1186,
+      "text": "OverlayImpl::findPeerByPublicKey(PublicKey const& pubKey)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1203,
+      "text": "OverlayImpl::broadcast(protocol::TMProposeSet& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1206,
+      "text": "for_each([&](std::shared_ptr<PeerImp>&& p) { p->send(sm); });"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1210,
+      "text": "OverlayImpl::relay("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1219,
+      "text": "for_each([&](std::shared_ptr<PeerImp>&& p) {"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1229,
+      "text": "OverlayImpl::broadcast(protocol::TMValidation& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1232,
+      "text": "for_each([sm](std::shared_ptr<PeerImp>&& p) { p->send(sm); });"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1236,
+      "text": "OverlayImpl::relay("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1245,
+      "text": "for_each([&](std::shared_ptr<PeerImp>&& p) {"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1255,
+      "text": "OverlayImpl::getManifestsMessages()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1266,
+      "text": "OverlayImpl::relay("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1271,
+      "text": "bool relay = tx.has_value();"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1272,
+      "text": "if (relay)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1278,
+      "text": "relay = !isPseudoTx(STTx{sit});"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1293,
+      "text": "if (!relay)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1322,
+      "text": "// relay to all disabled and some randomly selected enabled that"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1340,
+      "text": "// always relay to a peer with the disabled feature"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1360,
+      "text": "OverlayImpl::remove(Child& child)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1369,
+      "text": "OverlayImpl::stopChildren()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1372,
+      "text": "// (OverlayImpl::remove() may be called on this same thread).  So"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1377,
+      "text": "// start calling stop() on them.  That guarantees OverlayImpl::remove()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1401,
+      "text": "OverlayImpl::autoConnect()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1409,
+      "text": "OverlayImpl::sendEndpoints()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1427,
+      "text": "OverlayImpl::sendTxQueue()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1429,
+      "text": "for_each([](auto const& p) {"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1450,
+      "text": "OverlayImpl::unsquelch(PublicKey const& validator, Peer::id_t id) const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1461,
+      "text": "OverlayImpl::squelch("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1473,
+      "text": "OverlayImpl::updateSlotAndSquelch("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1501,
+      "text": "OverlayImpl::updateSlotAndSquelch("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1524,
+      "text": "OverlayImpl::deletePeer(Peer::id_t id)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1527,
+      "text": "return post(strand_, std::bind(&OverlayImpl::deletePeer, this, id));"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1533,
+      "text": "OverlayImpl::deleteIdlePeers()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1536,
+      "text": "return post(strand_, std::bind(&OverlayImpl::deleteIdlePeers, this));"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.h",
+      "line": 127,
+      "text": "// Transaction reduce-relay metrics"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.h",
+      "line": 195,
+      "text": "@param disabled a number of peers with tx reduce-relay"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.h",
+      "line": 197,
+      "text": "@param enabledInSkip a number of peers with tx reduce-relay"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.h",
+      "line": 217,
+      "text": "broadcast(protocol::TMProposeSet& m) override;"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.h",
+      "line": 220,
+      "text": "broadcast(protocol::TMValidation& m) override;"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.h",
+      "line": 223,
+      "text": "relay("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.h",
+      "line": 229,
+      "text": "relay("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.h",
+      "line": 235,
+      "text": "relay("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.h",
+      "line": 271,
+      "text": "for_each(UnaryFunc&& f) const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.h",
+      "line": 427,
+      "text": "/** Add tx reduce-relay metrics. */"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.h",
+      "line": 435,
+      "text": "std::bind(&OverlayImpl::addTxMetrics<Args...>, this, args...));"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.h",
+      "line": 607,
+      "text": "\"ripple::OverlayImpl::collect_metrics : counts size do match\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.h",
+      "line": 619,
+      "text": "\"ripple::OverlayImpl::collect_metrics : gauge and counter \""
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 61,
+      "text": "/** How often we PING the peer to check for latency and sendq probe */"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 68,
+      "text": "PeerImp::PeerImp("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 125,
+      "text": "<< \" vp reduce-relay base squelch enabled \""
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 130,
+      "text": "<< \" tx reduce-relay enabled \" << txReduceRelayEnabled_ << \" on \""
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 157,
+      "text": "PeerImp::run()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 160,
+      "text": "return post(strand_, std::bind(&PeerImp::run, shared_from_this()));"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 215,
+      "text": "PeerImp::stop()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 218,
+      "text": "return post(strand_, std::bind(&PeerImp::stop, shared_from_this()));"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 241,
+      "text": "PeerImp::send(std::shared_ptr<Message> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 248,
+      "text": "return post(strand_, std::bind(&PeerImp::send, shared_from_this(), m));"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 287,
+      "text": "<< \" sendq: \" << sendq_size;"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 302,
+      "text": "&PeerImp::onWriteMessage,"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 309,
+      "text": "PeerImp::sendTxQueue()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 313,
+      "text": "strand_, std::bind(&PeerImp::sendTxQueue, shared_from_this()));"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 318,
+      "text": "std::for_each(txQueue_.begin(), txQueue_.end(), [&](auto const& hash) {"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 328,
+      "text": "PeerImp::addTxQueue(uint256 const& hash)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 332,
+      "text": "strand_, std::bind(&PeerImp::addTxQueue, shared_from_this(), hash));"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 345,
+      "text": "PeerImp::removeTxQueue(uint256 const& hash)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 350,
+      "text": "std::bind(&PeerImp::removeTxQueue, shared_from_this(), hash));"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 357,
+      "text": "PeerImp::charge(Resource::Charge const& fee, std::string const& context)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 364,
+      "text": "std::bind(&PeerImp::charge, shared_from_this(), fee, context));"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 378,
+      "text": "PeerImp::crawl() const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 387,
+      "text": "PeerImp::cluster() const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 393,
+      "text": "PeerImp::getVersion() const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 409,
+      "text": "PeerImp::json()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 527,
+      "text": "PeerImp::supportsFeature(ProtocolFeature f) const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 544,
+      "text": "PeerImp::hasLedger(uint256 const& hash, std::uint32_t seq) const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 559,
+      "text": "PeerImp::ledgerRange(std::uint32_t& minSeq, std::uint32_t& maxSeq) const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 568,
+      "text": "PeerImp::hasTxSet(uint256 const& hash) const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 576,
+      "text": "PeerImp::cycleStatus()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 586,
+      "text": "PeerImp::hasRange(std::uint32_t uMin, std::uint32_t uMax)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 596,
+      "text": "PeerImp::close()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 600,
+      "text": "\"ripple::PeerImp::close : strand in this thread\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 620,
+      "text": "PeerImp::fail(std::string const& reason)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 626,
+      "text": "(void(Peer::*)(std::string const&)) & PeerImp::fail,"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 639,
+      "text": "PeerImp::fail(std::string const& name, error_code ec)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 643,
+      "text": "\"ripple::PeerImp::fail : strand in this thread\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 654,
+      "text": "PeerImp::gracefulClose()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 658,
+      "text": "\"ripple::PeerImp::gracefulClose : strand in this thread\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 660,
+      "text": "socket_.is_open(), \"ripple::PeerImp::gracefulClose : socket is open\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 663,
+      "text": "\"ripple::PeerImp::gracefulClose : socket is not closing\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 671,
+      "text": "&PeerImp::onShutdown, shared_from_this(), std::placeholders::_1)));"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 675,
+      "text": "PeerImp::setTimer()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 688,
+      "text": "&PeerImp::onTimer, shared_from_this(), std::placeholders::_1)));"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 693,
+      "text": "PeerImp::cancelTimer()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 702,
+      "text": "PeerImp::makePrefix(id_t id)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 710,
+      "text": "PeerImp::onTimer(error_code const& ec)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 774,
+      "text": "PeerImp::onShutdown(error_code ec)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 790,
+      "text": "PeerImp::doAccept()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 794,
+      "text": "\"ripple::PeerImp::doAccept : empty read buffer\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 858,
+      "text": "PeerImp::name() const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 865,
+      "text": "PeerImp::domain() const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 875,
+      "text": "PeerImp::doProtocolStart()"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 913,
+      "text": "PeerImp::onReadMessage(error_code ec, std::size_t bytes_transferred)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1007,
+      "text": "&PeerImp::onReadMessage,"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1014,
+      "text": "PeerImp::onWriteMessage(error_code ec, std::size_t bytes_transferred)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1034,
+      "text": "\"ripple::PeerImp::onWriteMessage : non-empty send buffer\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1046,
+      "text": "&PeerImp::onWriteMessage,"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1057,
+      "text": "&PeerImp::onShutdown,"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1070,
+      "text": "PeerImp::onMessageUnknown(std::uint16_t type)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1076,
+      "text": "PeerImp::onMessageBegin("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1119,
+      "text": "PeerImp::onMessageEnd("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1128,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMManifests> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1159,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMPing> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1196,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMCluster> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1252,
+      "text": "app_.cluster().for_each([&fees, thresh](ClusterNode const& status) {"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1268,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMEndpoints> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1325,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMTransaction> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1331,
+      "text": "PeerImp::handleTransaction("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1338,
+      "text": "(\"ripple::PeerImp::handleTransaction : valid inputs\"));"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1358,
+      "text": "// Charge strongly for attempting to relay a txn with tfInnerBatchTxn"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1472,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMGetLedger> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1568,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMProofPathRequest> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1607,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMProofPathResponse> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1631,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMReplayDeltaRequest> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1670,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMReplayDeltaResponse> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1694,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMLedgerData> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1748,
+      "text": "// If there is a request cookie, attempt to relay the message"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1785,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMProposeSet> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1906,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMStatusChange> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2081,
+      "text": "PeerImp::checkTracking(std::uint32_t validationSeq)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2100,
+      "text": "PeerImp::checkTracking(std::uint32_t seq1, std::uint32_t seq2)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2104,
+      "text": "if (diff < Tuning::convergedLedgerLimit)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2110,
+      "text": "if ((diff > Tuning::divergedLedgerLimit) &&"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2122,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMHaveTransactionSet> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2148,
+      "text": "PeerImp::onValidatorListMessage("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2204,
+      "text": "// Newest list is expired, and that needs to be broadcast, too"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2212,
+      "text": "\"ripple::PeerImp::onValidatorListMessage : publisher key is \""
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2221,
+      "text": "\"ripple::PeerImp::onValidatorListMessage : lower sequence\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2234,
+      "text": "\"ripple::PeerImp::onValidatorListMessage : nonzero sequence \""
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2239,
+      "text": "\"ripple::PeerImp::onValidatorListMessage : maximum sequence\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2252,
+      "text": "\"ripple::PeerImp::onValidatorListMessage : invalid best list \""
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2298,
+      "text": "\"ripple::PeerImp::onValidatorListMessage : invalid worst list \""
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2314,
+      "text": "// Newest list is expired, and that needs to be broadcast, too"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2360,
+      "text": "\"ripple::PeerImp::onValidatorListMessage : invalid list \""
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2368,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMValidatorList> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2397,
+      "text": "PeerImp::onMessage("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2437,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMValidation> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2453,
+      "text": "// Require canonical field order: the relay suppression key is"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2577,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMGetObjectByHash> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2612,
+      "text": "<< \"TMGetObjectByHash: tx reduce-relay is disabled\";"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2736,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMHaveTransactions> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2741,
+      "text": "<< \"TMHaveTransactions: tx reduce-relay is disabled\";"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2755,
+      "text": "PeerImp::handleHaveTransactions("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2805,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMTransactions> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2810,
+      "text": "<< \"TMTransactions: tx reduce-relay is disabled\";"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2829,
+      "text": "PeerImp::onMessage(std::shared_ptr<protocol::TMSquelch> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2837,
+      "text": "(on_message_fn)&PeerImp::onMessage, shared_from_this(), m));"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2875,
+      "text": "PeerImp::addLedger("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2891,
+      "text": "PeerImp::doFetchPack(std::shared_ptr<protocol::TMGetObjectByHash> const& packet)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2925,
+      "text": "PeerImp::doTransactions("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2980,
+      "text": "PeerImp::checkTransaction("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3038,
+      "text": "\"ripple::PeerImp::checkTransaction Transaction created \""
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3047,
+      "text": "// Tell the overlay about it, but don't relay it."
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3055,
+      "text": "app_.overlay().relay(tx->getID(), {}, *toSkip);"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3133,
+      "text": "PeerImp::checkPropose("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3141,
+      "text": "XRPL_ASSERT(packet, \"ripple::PeerImp::checkPropose : non-null packet\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3151,
+      "text": "bool relay;"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3154,
+      "text": "relay = app_.getOPs().processTrustedProposal(peerPos);"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3156,
+      "text": "relay = app_.config().RELAY_UNTRUSTED_PROPOSALS == 1 || cluster();"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3158,
+      "text": "if (relay)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3164,
+      "text": "auto haveMessage = app_.overlay().relay("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3176,
+      "text": "PeerImp::checkValidation("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3200,
+      "text": "overlay_.relay(*packet, key, val->getSignerPublic());"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3229,
+      "text": "ov.for_each([&](std::shared_ptr<PeerImp>&& p) {"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3257,
+      "text": "ov.for_each([&](std::shared_ptr<PeerImp>&& p) {"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3273,
+      "text": "PeerImp::sendLedgerBase("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3313,
+      "text": "PeerImp::getLedger(std::shared_ptr<protocol::TMGetLedger> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3331,
+      "text": "// Attempt to relay the request to a peer"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3347,
+      "text": "<< \"getLedger: Failed to find peer to relay request\";"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3383,
+      "text": "// Do not resource charge a peer responding to a relay"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3409,
+      "text": "PeerImp::getTxSet(std::shared_ptr<protocol::TMGetLedger> const& m) const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3420,
+      "text": "// Attempt to relay the request to a peer"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3431,
+      "text": "<< \"getTxSet: Failed to find relay peer\";"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3444,
+      "text": "PeerImp::processLedgerRequest(std::shared_ptr<protocol::TMGetLedger> const& m)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3446,
+      "text": "// Do not resource charge a peer responding to a relay"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3623,
+      "text": "PeerImp::getScore(bool haveItem) const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3661,
+      "text": "PeerImp::isHighLatency() const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3668,
+      "text": "PeerImp::Metrics::add_message(std::uint64_t bytes)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3694,
+      "text": "PeerImp::Metrics::average_bytes() const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3701,
+      "text": "PeerImp::Metrics::total_bytes() const"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.h",
+      "line": 55,
+      "text": "public OverlayImpl::Child"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.h",
+      "line": 159,
+      "text": "\"ripple::PeerImp::ChargeWithContext::update : fee increases\");"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.h",
+      "line": 193,
+      "text": "// true if tx reduce-relay feature is enabled on the peer."
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.h",
+      "line": 654,
+      "text": "PeerImp::PeerImp("
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.h",
+      "line": 714,
+      "text": "<< \" vp reduce-relay base squelch enabled \""
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.h",
+      "line": 719,
+      "text": "<< \" tx reduce-relay enabled \" << txReduceRelayEnabled_ << \" on \""
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/PeerImp.h",
+      "line": 725,
+      "text": "PeerImp::sendEndpoints(FwdIt first, FwdIt last)"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/Tuning.h",
+      "line": 32,
+      "text": "convergedLedgerLimit = 24,"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/Tuning.h",
+      "line": 36,
+      "text": "divergedLedgerLimit = 128,"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/Tuning.h",
+      "line": 44,
+      "text": "/** How many timer intervals a sendq has to stay large before we disconnect"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/Tuning.h",
+      "line": 58,
+      "text": "checkIdlePeers = 4,"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/TxMetrics.h",
+      "line": 38,
+      "text": "per second, but for a number of selected peers to relay per transaction"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/TxMetrics.h",
+      "line": 87,
+      "text": "/** Run transaction reduce-relay feature related metrics */"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/TxMetrics.h",
+      "line": 101,
+      "text": "// Peers selected to relay in each transaction sample average"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/TxMetrics.h",
+      "line": 103,
+      "text": "// Peers suppressed to relay in each transaction sample average"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/TxMetrics.h",
+      "line": 105,
+      "text": "// Peers with tx reduce-relay feature not enabled"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/TxMetrics.h",
+      "line": 116,
+      "text": "@param selected number of selected peers to relay"
+    },
+    {
+      "category": "peer_overlay",
+      "file": "src/xrpld/overlay/detail/TxMetrics.h",
+      "line": 118,
+      "text": "@param notEnabled number of peers with tx reduce-relay featured disabled"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Bootcache.cpp",
+      "line": 227,
+      "text": "if (size() <= Tuning::bootcacheSize)"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Counts.h",
+      "line": 90,
+      "text": "if (m_attempts >= Tuning::maxConnectAttempts)"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Counts.h",
+      "line": 92,
+      "text": "return Tuning::maxConnectAttempts - m_attempts;"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Endpoint.cpp",
+      "line": 27,
+      "text": ": hops(std::min(hops_, Tuning::maxHops + 1)), address(ep)"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Fixed.h",
+      "line": 50,
+      "text": "std::min(m_failures + 1, Tuning::connectionBackoff.size() - 1);"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Fixed.h",
+      "line": 52,
+      "text": "now + std::chrono::minutes(Tuning::connectionBackoff[m_failures]);"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Handouts.h",
+      "line": 159,
+      "text": "if (ep.hops > Tuning::maxHops)"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Handouts.h",
+      "line": 200,
+      "text": "return list_.size() >= Tuning::numberOfEndpoints;"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Handouts.h",
+      "line": 229,
+      "text": "list_.reserve(Tuning::numberOfEndpoints);"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Handouts.h",
+      "line": 239,
+      "text": "if (ep.hops > Tuning::maxHops)"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Livecache.h",
+      "line": 230,
+      "text": "// Endpoints coming in at maxHops are stored at maxHops +1,"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Livecache.h",
+      "line": 231,
+      "text": "// but not given out (since they would exceed maxHops). They"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Livecache.h",
+      "line": 234,
+      "text": "using Histogram = std::array<int, 1 + Tuning::maxHops + 1>;"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Livecache.h",
+      "line": 235,
+      "text": "using lists_type = std::array<list_type, 1 + Tuning::maxHops + 1>;"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Livecache.h",
+      "line": 411,
+      "text": "m_cache.clock().now() - Tuning::liveCacheSecondsToLive);"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Livecache.h",
+      "line": 432,
+      "text": "// message at maxHops we will store it at maxHops + 1."
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Livecache.h",
+      "line": 438,
+      "text": "ep.hops <= (Tuning::maxHops + 1),"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Livecache.h",
+      "line": 479,
+      "text": "m_cache.clock().now() - Tuning::liveCacheSecondsToLive);"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Livecache.h",
+      "line": 538,
+      "text": "e.endpoint.hops <= Tuning::maxHops + 1,"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Livecache.h",
+      "line": 550,
+      "text": "numHops <= Tuning::maxHops + 1,"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Logic.h",
+      "line": 727,
+      "text": "if (ep.hops > Tuning::maxHops)"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/PeerfinderConfig.cpp",
+      "line": 27,
+      "text": ": maxPeers(Tuning::defaultMaxPeers)"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/PeerfinderConfig.cpp",
+      "line": 41,
+      "text": "(maxPeers * Tuning::outPercent + 50) / 100,"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/PeerfinderConfig.cpp",
+      "line": 42,
+      "text": "std::size_t(Tuning::minOutCount));"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/PeerfinderConfig.cpp",
+      "line": 55,
+      "text": "if (inPeers > Tuning::defaultMaxPeers)"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/PeerfinderConfig.cpp",
+      "line": 57,
+      "text": "5, static_cast<int>(inPeers / Tuning::defaultMaxPeers));"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/PeerfinderConfig.cpp",
+      "line": 98,
+      "text": "if (config.maxPeers < Tuning::minOutCount)"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/PeerfinderConfig.cpp",
+      "line": 99,
+      "text": "config.maxPeers = Tuning::minOutCount;"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/SlotImp.cpp",
+      "line": 149,
+      "text": "beast::expire(cache, Tuning::liveCacheSecondsToLive);"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Tuning.h",
+      "line": 40,
+      "text": "secondsPerConnect = 10"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Tuning.h",
+      "line": 44,
+      "text": "maxConnectAttempts = 20"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Tuning.h",
+      "line": 48,
+      "text": "minOutCount and outPercent * Config::maxPeers specially"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Tuning.h",
+      "line": 52,
+      "text": "outPercent = 15"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Tuning.h",
+      "line": 59,
+      "text": "minOutCount = 10"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Tuning.h",
+      "line": 63,
+      "text": "defaultMaxPeers = 21"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Tuning.h",
+      "line": 79,
+      "text": "static std::array<int, 10> const connectionBackoff{"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Tuning.h",
+      "line": 90,
+      "text": "bootcacheSize = 1000"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Tuning.h",
+      "line": 110,
+      "text": "std::uint32_t constexpr maxHops = 6;"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Tuning.h",
+      "line": 113,
+      "text": "std::uint32_t constexpr numberOfEndpoints = 2 * maxHops;"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Tuning.h",
+      "line": 117,
+      "text": "std::max<decltype(numberOfEndpoints)>(numberOfEndpoints * 2, 64);"
+    },
+    {
+      "category": "peerfinder_topology",
+      "file": "src/xrpld/peerfinder/detail/Tuning.h",
+      "line": 128,
+      "text": "std::chrono::seconds constexpr liveCacheSecondsToLive(30);"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/core/Config.h",
+      "line": 275,
+      "text": "bool TX_REDUCE_RELAY_ENABLE = false;"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/core/Config.h",
+      "line": 285,
+      "text": "std::size_t TX_REDUCE_RELAY_MIN_PEERS = 20;"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/core/Config.h",
+      "line": 288,
+      "text": "std::size_t TX_RELAY_PERCENTAGE = 25;"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/core/detail/Config.cpp",
+      "line": 779,
+      "text": "TX_REDUCE_RELAY_ENABLE = sec.value_or(\"tx_enable\", false);"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/core/detail/Config.cpp",
+      "line": 781,
+      "text": "TX_REDUCE_RELAY_MIN_PEERS = sec.value_or(\"tx_min_peers\", 20);"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/core/detail/Config.cpp",
+      "line": 782,
+      "text": "TX_RELAY_PERCENTAGE = sec.value_or(\"tx_relay_percentage\", 25);"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/core/detail/Config.cpp",
+      "line": 783,
+      "text": "if (TX_RELAY_PERCENTAGE < 10 || TX_RELAY_PERCENTAGE > 100 ||"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/core/detail/Config.cpp",
+      "line": 784,
+      "text": "TX_REDUCE_RELAY_MIN_PEERS < 10)"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Peer.h",
+      "line": 73,
+      "text": "addTxQueue(uint256 const&) = 0;"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/ReduceRelayCommon.h",
+      "line": 34,
+      "text": "// rand{MIN_UNSQUELCH_EXPIRE, max_squelch},"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/ReduceRelayCommon.h",
+      "line": 37,
+      "text": "//     MAX_UNSQUELCH_EXPIRE_PEERS)"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/ReduceRelayCommon.h",
+      "line": 38,
+      "text": "static constexpr auto MIN_UNSQUELCH_EXPIRE = std::chrono::seconds{300};"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/ReduceRelayCommon.h",
+      "line": 41,
+      "text": "static constexpr auto MAX_UNSQUELCH_EXPIRE_PEERS = std::chrono::seconds{3600};"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/ReduceRelayCommon.h",
+      "line": 46,
+      "text": "// MIN_MESSAGE_THRESHOLD to considered pool once MAX_SELECTED_PEERS"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/ReduceRelayCommon.h",
+      "line": 51,
+      "text": "static constexpr uint16_t MAX_SELECTED_PEERS = 5;"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Slot.h",
+      "line": 78,
+      "text": "/** Squelch handler"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Slot.h",
+      "line": 81,
+      "text": "* @param duration Squelch duration in seconds"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Slot.h",
+      "line": 117,
+      "text": "* @param handler Squelch/Unsquelch implementation"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Slot.h",
+      "line": 215,
+      "text": "/** Get random squelch duration between MIN_UNSQUELCH_EXPIRE and"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Slot.h",
+      "line": 217,
+      "text": "*     MAX_UNSQUELCH_EXPIRE_PEERS)"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Slot.h",
+      "line": 433,
+      "text": "if (m > MAX_UNSQUELCH_EXPIRE_PEERS)"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Slot.h",
+      "line": 435,
+      "text": "m = MAX_UNSQUELCH_EXPIRE_PEERS;"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Slot.h",
+      "line": 439,
+      "text": "return seconds{ripple::rand_int(MIN_UNSQUELCH_EXPIRE / 1s, m / 1s)};"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Slot.h",
+      "line": 582,
+      "text": "* @param handler Squelch/unsquelch implementation"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Squelch.h",
+      "line": 38,
+      "text": "class Squelch"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Squelch.h",
+      "line": 43,
+      "text": "explicit Squelch(beast::Journal journal) : journal_(journal)"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Squelch.h",
+      "line": 46,
+      "text": "virtual ~Squelch() = default;"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Squelch.h",
+      "line": 48,
+      "text": "/** Squelch validation/proposal relaying for the validator"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Squelch.h",
+      "line": 50,
+      "text": "* @param squelchDuration Squelch duration in seconds"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Squelch.h",
+      "line": 80,
+      "text": "Squelch<clock_type>::addSquelch("
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Squelch.h",
+      "line": 84,
+      "text": "if (squelchDuration >= MIN_UNSQUELCH_EXPIRE &&"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Squelch.h",
+      "line": 85,
+      "text": "squelchDuration <= MAX_UNSQUELCH_EXPIRE_PEERS)"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Squelch.h",
+      "line": 102,
+      "text": "Squelch<clock_type>::removeSquelch(PublicKey const& validator)"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/Squelch.h",
+      "line": 109,
+      "text": "Squelch<clock_type>::expireSquelch(PublicKey const& validator)"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/ConnectAttempt.cpp",
+      "line": 211,
+      "text": "app_.config().TX_REDUCE_RELAY_ENABLE,"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/Handshake.cpp",
+      "line": 416,
+      "text": "app.config().TX_REDUCE_RELAY_ENABLE,"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 20,
+      "text": "#include <xrpld/app/misc/HashRouter.h>"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 108,
+      "text": "if (overlay_.app_.config().TX_REDUCE_RELAY_ENABLE)"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1215,
+      "text": "if (auto const toSkip = app_.getHashRouter().shouldRelay(uid))"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1241,
+      "text": "if (auto const toSkip = app_.getHashRouter().shouldRelay(uid))"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1295,
+      "text": "if (!app_.config().TX_REDUCE_RELAY_ENABLE)"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1302,
+      "text": "p->addTxQueue(hash);"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1309,
+      "text": "auto const minRelay = app_.config().TX_REDUCE_RELAY_MIN_PEERS + disabled;"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1311,
+      "text": "if (!app_.config().TX_REDUCE_RELAY_ENABLE || total <= minRelay)"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1315,
+      "text": "if (app_.config().TX_REDUCE_RELAY_ENABLE ||"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1324,
+      "text": "auto const enabledTarget = app_.config().TX_REDUCE_RELAY_MIN_PEERS +"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1325,
+      "text": "(total - minRelay) * app_.config().TX_RELAY_PERCENTAGE / 100;"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/OverlayImpl.cpp",
+      "line": 1352,
+      "text": "p->addTxQueue(hash);"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 25,
+      "text": "#include <xrpld/app/misc/HashRouter.h>"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 99,
+      "text": ", squelch_(app_.journal(\"Squelch\"))"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 116,
+      "text": "app_.config().TX_REDUCE_RELAY_ENABLE))"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 328,
+      "text": "PeerImp::addTxQueue(uint256 const& hash)"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 332,
+      "text": "strand_, std::bind(&PeerImp::addTxQueue, shared_from_this(), hash));"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 336,
+      "text": "JLOG(p_journal_.warn()) << \"addTxQueue exceeds the cap\";"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 341,
+      "text": "JLOG(p_journal_.trace()) << \"addTxQueue \" << txQueue_.size();"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 1848,
+      "text": "// Count unique messages (Slots has it's own 'HashRouter'), which a peer"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 2516,
+      "text": "// Count unique messages (Slots has it's own 'HashRouter'), which a"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.cpp",
+      "line": 3049,
+      "text": "app_.getHashRouter().shouldRelay(tx->getID());"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.h",
+      "line": 25,
+      "text": "#include <xrpld/app/misc/HashRouter.h>"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.h",
+      "line": 26,
+      "text": "#include <xrpld/overlay/Squelch.h>"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.h",
+      "line": 120,
+      "text": "reduce_relay::Squelch<UptimeClock> squelch_;"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.h",
+      "line": 303,
+      "text": "addTxQueue(uint256 const& hash) override;"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.h",
+      "line": 686,
+      "text": ", squelch_(app_.journal(\"Squelch\"))"
+    },
+    {
+      "category": "propagation_relay",
+      "file": "src/xrpld/overlay/detail/PeerImp.h",
+      "line": 703,
+      "text": "app_.config().TX_REDUCE_RELAY_ENABLE))"
+    },
+    {
+      "category": "validation_freshness",
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1502,
+      "text": "auto const peerCutoff = now_ - parms.proposeFRESHNESS;"
+    },
+    {
+      "category": "validation_freshness",
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1503,
+      "text": "auto const ourCutoff = now_ - parms.proposeINTERVAL;"
+    },
+    {
+      "category": "validation_freshness",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 51,
+      "text": "std::chrono::seconds const validationVALID_WALL = std::chrono::minutes{5};"
+    },
+    {
+      "category": "validation_freshness",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 59,
+      "text": "std::chrono::seconds const validationVALID_LOCAL = std::chrono::minutes{3};"
+    },
+    {
+      "category": "validation_freshness",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 66,
+      "text": "std::chrono::seconds const validationVALID_EARLY = std::chrono::minutes{3};"
+    },
+    {
+      "category": "validation_freshness",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 69,
+      "text": "std::chrono::seconds const proposeFRESHNESS = std::chrono::seconds{20};"
+    },
+    {
+      "category": "validation_freshness",
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 72,
+      "text": "std::chrono::seconds const proposeINTERVAL = std::chrono::seconds{12};"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/NetworkOPs.cpp",
+      "line": 2084,
+      "text": "TrustChanges const changes = app_.validators().updateTrusted("
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/ValidatorList.h",
+      "line": 233,
+      "text": "std::atomic<std::size_t> quorum_;"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/ValidatorList.h",
+      "line": 234,
+      "text": "std::optional<std::size_t> minimumQuorum_;"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/ValidatorList.h",
+      "line": 237,
+      "text": "hash_map<PublicKey, PublisherListCollection> publisherLists_;"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/ValidatorList.h",
+      "line": 246,
+      "text": "std::size_t listThreshold_;"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/ValidatorList.h",
+      "line": 251,
+      "text": "hash_set<PublicKey> trustedSigningKeys_;"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/ValidatorList.h",
+      "line": 485,
+      "text": "updateTrusted("
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/ValidatorList.h",
+      "line": 508,
+      "text": "return quorum_;"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/ValidatorList.h",
+      "line": 689,
+      "text": "return {quorum_, trustedSigningKeys_};"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/ValidatorList.h",
+      "line": 924,
+      "text": "calculateQuorum("
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 132,
+      "text": ", quorum_(minimumQuorum.value_or(1))  // Genesis ledger quorum"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 133,
+      "text": ", minimumQuorum_(minimumQuorum)"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 134,
+      "text": ", listThreshold_(1)"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 186,
+      "text": "if (publisherLists_.count(id))"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 193,
+      "text": "publisherLists_[id].status = status;"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 199,
+      "text": "listThreshold_ = *listThreshold;"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 202,
+      "text": "listThreshold_ > 0 && listThreshold_ <= publisherLists_.size(),"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 205,
+      "text": "<< listThreshold_;"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 210,
+      "text": "listThreshold_ = (publisherLists_.size() < 3)"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 212,
+      "text": ": publisherLists_.size() / 2 + 1;"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 214,
+      "text": "<< listThreshold_;"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 225,
+      "text": "// The local validator must meet listThreshold_ so the validator does"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 228,
+      "text": "keyListings_.insert({*localPubKey_, listThreshold_});"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 265,
+      "text": "auto ret = keyListings_.insert({*id, listThreshold_});"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 384,
+      "text": "buildFileData(strHex(pubKey), publisherLists_.at(pubKey), j_);"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 963,
+      "text": "for (auto const& [_, listCollection] : publisherLists_)"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 983,
+      "text": "publisherLists_[*result.publisherKey].maxSequence)"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 985,
+      "text": "auto const& pubCollection = publisherLists_[*result.publisherKey];"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1043,
+      "text": "if (result.publisherKey && publisherLists_.count(*result.publisherKey))"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1045,
+      "text": "auto& pubCollection = publisherLists_[*result.publisherKey];"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1191,
+      "text": "if (publisherLists_.count(pubKey))"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1193,
+      "text": "auto const& pubCollection = publisherLists_[pubKey];"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1211,
+      "text": "auto& pubCollection = publisherLists_[pubKey];"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1231,
+      "text": "// already been moved in to \"current\" by \"updateTrusted()\", but race"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1330,
+      "text": "sites.reserve(publisherLists_.size());"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1331,
+      "text": "for (auto const& [pubKey, publisherCollection] : publisherLists_)"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1383,
+      "text": "if (!publisherLists_.count(manifest.masterKey))"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1396,
+      "text": "publisherLists_[masterPubKey].remaining.clear();"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1424,
+      "text": "auto const& listCollection = publisherLists_[masterPubKey];"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1520,
+      "text": "return identity.size() && publisherLists_.count(identity) &&"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1521,
+      "text": "publisherLists_.at(identity).status < PublisherStatus::revoked;"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1528,
+      "text": "return masterKey.size() && publisherLists_.count(masterKey) != 0;"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1548,
+      "text": "auto const iList = publisherLists_.find(publisherKey);"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1549,
+      "text": "if (iList == publisherLists_.end())"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1576,
+      "text": "return publisherLists_.size() + (localPublisherList.list.size() > 0);"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1590,
+      "text": "for (auto const& [_, collection] : publisherLists_)"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1649,
+      "text": "res[jss::validation_quorum] = static_cast<Json::UInt>(quorum_);"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1679,
+      "text": "x[jss::validator_list_threshold] = Json::UInt(listThreshold_);"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1692,
+      "text": "for (auto const& [publicKey, pubCollection] : publisherLists_)"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1797,
+      "text": "for (auto const& [key, plCollection] : publisherLists_)"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1832,
+      "text": "auto const iter = publisherLists_.find(id);"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1834,
+      "text": "if (iter == publisherLists_.end() ||"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1845,
+      "text": "ValidatorList::calculateQuorum("
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1851,
+      "text": "if (minimumQuorum_ > 0)"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1854,
+      "text": "<< *minimumQuorum_"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1856,
+      "text": "return *minimumQuorum_;"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1859,
+      "text": "if (!publisherLists_.empty())"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1864,
+      "text": "for (auto const& list : publisherLists_)"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1871,
+      "text": "// 1. The minimum required intersection between lists listThreshold_"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1881,
+      "text": "//      N: number of publishers i.e. publisherLists_.size()"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1882,
+      "text": "//      M: minimum required intersection i.e. listThreshold_"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1889,
+      "text": "listThreshold_,  //"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1890,
+      "text": "publisherLists_.size() - listThreshold_ + 1);"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1893,
+      "text": "\"ripple::ValidatorList::calculateQuorum : nonzero error threshold\");"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1938,
+      "text": "ValidatorList::updateTrusted("
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1956,
+      "text": "for (auto& [pubKey, collection] : publisherLists_)"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1971,
+      "text": "\"ripple::ValidatorList::updateTrusted : sequential \""
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1976,
+      "text": "\"ripple::ValidatorList::updateTrusted : non-end of \""
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1985,
+      "text": "\"ripple::ValidatorList::updateTrusted : maximum time\");"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1993,
+      "text": "\"ripple::ValidatorList::updateTrusted : sequence match\");"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 2042,
+      "text": "kit->second < listThreshold_ ||  //"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 2051,
+      "text": "kit->second >= listThreshold_,"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 2052,
+      "text": "\"ripple::ValidatorList::updateTrusted : count meets threshold\");"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 2059,
+      "text": "if (val.second >= listThreshold_ &&"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 2069,
+      "text": "trustedSigningKeys_.clear();"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 2079,
+      "text": "\"ripple::ValidatorList::updateTrusted : found signing key\");"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 2080,
+      "text": "trustedSigningKeys_.insert(*signingKey);"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 2109,
+      "text": "quorum_ = calculateQuorum(unlSize, effectiveUnlSize, seenSize);"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 2111,
+      "text": "JLOG(j_.debug()) << \"Using quorum of \" << quorum_ << \" for new set of \""
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 2116,
+      "text": "if (unlSize < quorum_)"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 2118,
+      "text": "JLOG(j_.warn()) << \"New quorum of \" << quorum_"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 2123,
+      "text": "if ((publisherLists_.size() || localPublisherList.list.size()) &&"
+    },
+    {
+      "category": "validator_list_quorum",
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 2144,
+      "text": "return listThreshold_;"
+    }
+  ],
+  "entry_count": 532,
+  "files_scanned": 158,
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55"
+}

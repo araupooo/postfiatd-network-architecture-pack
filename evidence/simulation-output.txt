@@ -1,0 +1,23 @@
+== topology ==
+config_sha256=4779ab1c2b21150e335a9a650d904aa9df65e4a98376e5cdacc2f9f4764d1a5b
+nodes=200 out_degree=10 degree_min=12 degree_median=20 degree_max=29 degree_mean=19.58
+reachable_min=200/200 mean_hops=2.010 max_hops_over_sources=3
+hubs_removed=[29, 23, 67, 116, 39] reachable_from_0=195/195 mean_hops=1.990
+eclipse_p_all_outbound_attacker honest_fraction=0.9 p=0.000000
+eclipse_p_all_outbound_attacker honest_fraction=0.75 p=0.000001
+eclipse_p_all_outbound_attacker honest_fraction=0.5 p=0.000977
+== propagation ==
+config_sha256=ac8fd58090edb7bb23bbf24d480f24aec3a266f96716c5207888ffc606de600e
+mode=flood reached=200/200 steps_to_67pct=2 steps_to_95pct=3 sends=3380 duplicates=2704 duplicate_ratio=0.800
+mode=tx_reduce reached=200/200 steps_to_67pct=2 steps_to_95pct=3 sends=3271 duplicates=2614 duplicate_ratio=0.799
+mode=squelch reached=192/200 steps_to_67pct=2 steps_to_95pct=5 sends=680 duplicates=309 duplicate_ratio=0.454
+== quorum_and_ledger_close ==
+config_sha256=e87213c5b11411293041a4c43b7ab715d4599040946e5acc68a0ae8e0d4ae693
+unl=10 quorum_67pct=7 quorum_80pct=8 max_byzantine_tolerated_67=3 max_byzantine_tolerated_80=2 max_unique_between_two_unls_67_lt=3.30
+unl=20 quorum_67pct=14 quorum_80pct=16 max_byzantine_tolerated_67=6 max_byzantine_tolerated_80=4 max_unique_between_two_unls_67_lt=6.60
+unl=35 quorum_67pct=24 quorum_80pct=28 max_byzantine_tolerated_67=11 max_byzantine_tolerated_80=7 max_unique_between_two_unls_67_lt=11.55
+unl=100 quorum_67pct=67 quorum_80pct=80 max_byzantine_tolerated_67=33 max_byzantine_tolerated_80=20 max_unique_between_two_unls_67_lt=33.00
+unl=20 quorum=14 time_to_quorum_ms p50=2757 p95=4323 p99=5113 frac_over_max_consensus_15s=0.0000
+unl=35 quorum=24 time_to_quorum_ms p50=2817 p95=3970 p99=4434 frac_over_max_consensus_15s=0.0000
+avalanche_cutoffs=0%time->50%votes,50%time->65%votes,85%time->70%votes,200%time->95%votes
+done
